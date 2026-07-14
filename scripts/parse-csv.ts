@@ -1,8 +1,8 @@
-import { readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import Papa from 'papaparse'
-import type { Restaurant } from '../src/data/types.ts'
+import type { Media, Restaurant } from '../src/data/types.ts'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const CSV_PATH = path.resolve(
@@ -10,6 +10,7 @@ const CSV_PATH = path.resolve(
   '../client_data/Copy of Tech - Client Sheet - Current clients.csv',
 )
 const OUT_PATH = path.resolve(__dirname, '../src/data/restaurants.ts')
+const VIDEO_URLS_PATH = path.resolve(__dirname, '../client_data/video_urls.json')
 
 type CsvRow = {
   Resturants?: string
@@ -37,6 +38,10 @@ const { data } = Papa.parse<CsvRow>(csv, {
   skipEmptyLines: true,
 })
 
+const videoMap: Record<string, Media | { error: string }> = existsSync(VIDEO_URLS_PATH)
+  ? JSON.parse(readFileSync(VIDEO_URLS_PATH, 'utf-8'))
+  : {}
+
 const seen = new Set<string>()
 const restaurants: Restaurant[] = []
 
@@ -53,11 +58,16 @@ for (const row of data) {
   }
   seen.add(id)
 
+  const media = videoMap[id]
+  const mediaField: Media | undefined =
+    media && !('error' in media) ? { video: media.video, poster: media.poster } : undefined
+
   restaurants.push({
     id,
     name,
     websiteUrl: firstUrl(row['vercel links/ host link']),
     arMenuUrl: firstUrl(row['AR menu links']),
+    ...(mediaField && { media: mediaField }),
   })
 }
 

@@ -13,7 +13,7 @@ export function RestaurantCard({ restaurant }: Props) {
   const videoRef = useRef<HTMLVideoElement | null>(null)
 
   const media = restaurant.media
-  const poster = media?.poster ?? PLACEHOLDER_POSTER
+  const poster = media?.poster || PLACEHOLDER_POSTER
   const hasVideo = Boolean(media?.video)
   const openHref = restaurant.websiteUrl ?? restaurant.arMenuUrl
 

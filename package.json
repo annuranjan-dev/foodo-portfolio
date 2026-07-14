@@ -10,6 +10,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "data:build": "tsx scripts/parse-csv.ts",
+    "data:scrape-videos": "tsx scripts/scrape-videos.ts",
     "preview": "vite preview"
   },
   "dependencies": {

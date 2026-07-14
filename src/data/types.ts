@@ -1,6 +1,6 @@
 export type Media = {
   video: string
-  poster: string
+  poster?: string
 }
 
 export type Restaurant = {
