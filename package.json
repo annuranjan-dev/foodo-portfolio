@@ -13,6 +13,7 @@
     "data:scrape-videos": "tsx scripts/scrape-videos.ts",
     "data:scrape-logos": "tsx scripts/scrape-logos.ts",
     "data:screenshots": "tsx scripts/screenshot-homes.ts",
+    "data:screenshots-ar": "tsx scripts/screenshot-menus.ts",
     "preview": "vite preview"
   },
   "dependencies": {

@@ -8,7 +8,7 @@ type Props = {
 
 const TABS: { id: ProductTab; label: string }[] = [
   { id: 'websites', label: 'Websites' },
-  { id: 'menus', label: 'All Menu' },
+  { id: 'menus', label: 'AR Menu' },
 ]
 
 const TITLE = 'Foodo Portfolio'

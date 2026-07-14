@@ -1,21 +1,25 @@
 import { useEffect, useRef } from 'react'
-import type { Restaurant } from '@/data/types'
+import type { ProductTab, Restaurant } from '@/data/types'
 import { useInView } from '@/hooks/useInView'
 
 type Props = {
   restaurant: Restaurant
+  variant?: ProductTab
 }
 
 const PLACEHOLDER_POSTER = '/placeholder-poster.svg'
 
-export function RestaurantCard({ restaurant }: Props) {
+export function RestaurantCard({ restaurant, variant = 'websites' }: Props) {
   const [ref, inView] = useInView<HTMLDivElement>({ rootMargin: '200px' })
   const videoRef = useRef<HTMLVideoElement | null>(null)
 
   const media = restaurant.media
   const poster = media?.poster || PLACEHOLDER_POSTER
   const hasVideo = Boolean(media?.video)
-  const openHref = restaurant.websiteUrl ?? restaurant.arMenuUrl
+  const openHref =
+    variant === 'menus'
+      ? (restaurant.arMenuUrl ?? restaurant.websiteUrl)
+      : (restaurant.websiteUrl ?? restaurant.arMenuUrl)
 
   useEffect(() => {
     const video = videoRef.current
@@ -39,7 +43,7 @@ export function RestaurantCard({ restaurant }: Props) {
     >
       <div
         ref={ref}
-        className="relative aspect-[4/3] overflow-hidden rounded-xl bg-surface-2 shadow-card transition-shadow group-hover:shadow-card-hover"
+        className="relative aspect-[16/9] overflow-hidden rounded-xl bg-surface-2 shadow-card transition-shadow group-hover:shadow-card-hover"
       >
         {hasVideo ? (
           <video

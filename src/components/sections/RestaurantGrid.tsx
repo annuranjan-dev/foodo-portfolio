@@ -1,22 +1,23 @@
 import { AnimatePresence, motion, useMotionValue, useSpring } from 'motion/react'
 import type { MouseEvent } from 'react'
 import { RestaurantCard } from '@/components/ui/RestaurantCard'
-import type { Restaurant } from '@/data/types'
+import type { ProductTab, Restaurant } from '@/data/types'
 
 type Props = {
   restaurants: Restaurant[]
+  variant: ProductTab
 }
 
 const EASE = [0.16, 1, 0.3, 1] as const
 const TILT_MAX_DEG = 6
 const SPRING = { damping: 18, stiffness: 220, mass: 0.6 }
 
-export function RestaurantGrid({ restaurants }: Props) {
+export function RestaurantGrid({ restaurants, variant }: Props) {
   return (
     <section className="mx-auto max-w-7xl px-6 py-10">
       <motion.div
         layout
-        className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4"
+        className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
       >
         <AnimatePresence mode="popLayout">
           {restaurants.length === 0 && (
@@ -31,7 +32,7 @@ export function RestaurantGrid({ restaurants }: Props) {
             </motion.p>
           )}
           {restaurants.map((r, i) => (
-            <TiltCard key={r.id} restaurant={r} index={i} />
+            <TiltCard key={r.id} restaurant={r} variant={variant} index={i} />
           ))}
         </AnimatePresence>
       </motion.div>
@@ -39,7 +40,15 @@ export function RestaurantGrid({ restaurants }: Props) {
   )
 }
 
-function TiltCard({ restaurant, index }: { restaurant: Restaurant; index: number }) {
+function TiltCard({
+  restaurant,
+  variant,
+  index,
+}: {
+  restaurant: Restaurant
+  variant: ProductTab
+  index: number
+}) {
   const rotateX = useMotionValue(0)
   const rotateY = useMotionValue(0)
   const springX = useSpring(rotateX, SPRING)
@@ -80,7 +89,7 @@ function TiltCard({ restaurant, index }: { restaurant: Restaurant; index: number
       }}
       className="will-change-transform"
     >
-      <RestaurantCard restaurant={restaurant} />
+      <RestaurantCard restaurant={restaurant} variant={variant} />
     </motion.div>
   )
 }

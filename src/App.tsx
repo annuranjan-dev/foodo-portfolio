@@ -42,7 +42,7 @@ function App() {
             search={search}
             onSearchChange={setSearch}
           />
-          <RestaurantGrid restaurants={filtered} />
+          <RestaurantGrid restaurants={filtered} variant={tab} />
         </div>
       </div>
     </MotionConfig>

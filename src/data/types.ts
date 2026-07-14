@@ -11,6 +11,7 @@ export type Restaurant = {
   /** City/place — displayed on card badge + drives "Browse by type" filter. */
   type?: string
   cuisine?: string
+  /** Home page media (hero video + poster screenshot). */
   media?: Media
   /** Restaurant logo — overlaid on the card. */
   logo?: string
