@@ -10,8 +10,8 @@ const OUT_DIR = path.resolve(__dirname, '../public/screenshots')
 mkdirSync(OUT_DIR, { recursive: true })
 
 const VIEWPORT = { width: 1440, height: 900 }
-const NAV_TIMEOUT = 30_000
-const SETTLE_MS = 2_500
+const NAV_TIMEOUT = 45_000
+const SETTLE_MS = 3_500
 const UA =
   'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36'
 
@@ -39,7 +39,7 @@ for (const r of restaurants) {
 
   const page = await context.newPage()
   try {
-    await page.goto(r.websiteUrl, { waitUntil: 'load', timeout: NAV_TIMEOUT })
+    await page.goto(r.websiteUrl, { waitUntil: 'domcontentloaded', timeout: NAV_TIMEOUT })
     await page.waitForTimeout(SETTLE_MS)
     await page.screenshot({ path: outPath, type: 'jpeg', quality: 80 })
     console.log('✓')
