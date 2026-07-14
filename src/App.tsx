@@ -28,7 +28,7 @@ function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="relative min-h-screen bg-paper text-ink">
+      <div className="animated-page-bg relative min-h-screen text-ink">
         <BackgroundGradient />
         <div className="relative">
           <Hero activeTab={tab} onTabChange={setTab} />

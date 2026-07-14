@@ -12,6 +12,37 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+@keyframes bg-drift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animated-page-bg {
+  background: linear-gradient(
+    120deg,
+    #fffbeb 0%,
+    #f7fee7 25%,
+    #f0f9ff 50%,
+    #fdf4ff 75%,
+    #fffbeb 100%
+  );
+  background-size: 300% 300%;
+  background-position: 0% 50%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .animated-page-bg {
+    animation: bg-drift 24s ease-in-out infinite;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
