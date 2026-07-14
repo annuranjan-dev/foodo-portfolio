@@ -19,6 +19,9 @@ dist-ssr
 # Claude Code harness state
 .claude
 
+# Client data (private — not for commit)
+client_data/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

@@ -1,13 +1,46 @@
+import { useMemo, useState } from 'react'
+import { Filters } from '@/components/sections/Filters'
+import { Header } from '@/components/sections/Header'
+import { Hero } from '@/components/sections/Hero'
+import { RestaurantGrid } from '@/components/sections/RestaurantGrid'
+import { CUISINE_OPTIONS, TYPE_OPTIONS } from '@/data/filters'
+import { restaurants } from '@/data/restaurants'
+import type { ProductTab } from '@/data/types'
+
 function App() {
+  const [tab, setTab] = useState<ProductTab>('websites')
+  const [type, setType] = useState<string | null>(null)
+  const [cuisine, setCuisine] = useState<string | null>(null)
+  const [search, setSearch] = useState('')
+
+  const filtered = useMemo(() => {
+    const q = search.trim().toLowerCase()
+    return restaurants.filter((r) => {
+      if (tab === 'websites' && !r.websiteUrl) return false
+      if (tab === 'menus' && !r.arMenuUrl) return false
+      if (type && r.type && r.type !== type) return false
+      if (cuisine && r.cuisine && r.cuisine !== cuisine) return false
+      if (q && !r.name.toLowerCase().includes(q)) return false
+      return true
+    })
+  }, [tab, type, cuisine, search])
+
   return (
-    <main className="min-h-screen bg-paper text-ink">
-      <div className="mx-auto max-w-6xl px-6 py-24">
-        <h1 className="text-5xl font-semibold tracking-tight">Foodo</h1>
-        <p className="mt-4 text-lg opacity-70">
-          Portfolio scaffold ready. Awaiting Figma designs.
-        </p>
-      </div>
-    </main>
+    <div className="min-h-screen bg-paper text-ink">
+      <Header />
+      <Hero activeTab={tab} onTabChange={setTab} />
+      <Filters
+        types={TYPE_OPTIONS}
+        cuisines={CUISINE_OPTIONS}
+        selectedType={type}
+        selectedCuisine={cuisine}
+        onTypeChange={setType}
+        onCuisineChange={setCuisine}
+        search={search}
+        onSearchChange={setSearch}
+      />
+      <RestaurantGrid restaurants={filtered} />
+    </div>
   )
 }
 
