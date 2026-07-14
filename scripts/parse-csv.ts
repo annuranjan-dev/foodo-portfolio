@@ -11,6 +11,8 @@ const CSV_PATH = path.resolve(
 )
 const OUT_PATH = path.resolve(__dirname, '../src/data/restaurants.ts')
 const VIDEO_URLS_PATH = path.resolve(__dirname, '../client_data/video_urls.json')
+const LOGO_URLS_PATH = path.resolve(__dirname, '../client_data/logo_urls.json')
+const SCREENSHOTS_DIR = path.resolve(__dirname, '../public/screenshots')
 
 type CsvRow = {
   Resturants?: string
@@ -42,6 +44,10 @@ const videoMap: Record<string, Media | { error: string }> = existsSync(VIDEO_URL
   ? JSON.parse(readFileSync(VIDEO_URLS_PATH, 'utf-8'))
   : {}
 
+const logoMap: Record<string, { logo: string } | { error: string }> = existsSync(LOGO_URLS_PATH)
+  ? JSON.parse(readFileSync(LOGO_URLS_PATH, 'utf-8'))
+  : {}
+
 const seen = new Set<string>()
 const restaurants: Restaurant[] = []
 
@@ -58,9 +64,21 @@ for (const row of data) {
   }
   seen.add(id)
 
-  const media = videoMap[id]
+  const scraped = videoMap[id]
+  const video = scraped && !('error' in scraped) ? scraped.video : undefined
+  const screenshotPath = path.join(SCREENSHOTS_DIR, `${id}.jpg`)
+  const localPoster = existsSync(screenshotPath) ? `/screenshots/${id}.jpg` : undefined
+  const scrapedPoster = scraped && !('error' in scraped) ? scraped.poster : undefined
+  const poster = localPoster ?? scrapedPoster
+
   const mediaField: Media | undefined =
-    media && !('error' in media) ? { video: media.video, poster: media.poster } : undefined
+    video || poster ? { video: video ?? '', ...(poster && { poster }) } : undefined
+
+  const logoEntry = logoMap[id]
+  const logo =
+    logoEntry && !('error' in logoEntry)
+      ? logoEntry.logo.replaceAll('&amp;', '&')
+      : undefined
 
   restaurants.push({
     id,
@@ -68,6 +86,7 @@ for (const row of data) {
     websiteUrl: firstUrl(row['vercel links/ host link']),
     arMenuUrl: firstUrl(row['AR menu links']),
     ...(mediaField && { media: mediaField }),
+    ...(logo && { logo }),
   })
 }
 

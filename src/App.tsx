@@ -1,6 +1,5 @@
 import { useMemo, useState } from 'react'
 import { Filters } from '@/components/sections/Filters'
-import { Header } from '@/components/sections/Header'
 import { Hero } from '@/components/sections/Hero'
 import { RestaurantGrid } from '@/components/sections/RestaurantGrid'
 import { CUISINE_OPTIONS, TYPE_OPTIONS } from '@/data/filters'
@@ -27,7 +26,6 @@ function App() {
 
   return (
     <div className="min-h-screen bg-paper text-ink">
-      <Header />
       <Hero activeTab={tab} onTabChange={setTab} />
       <Filters
         types={TYPE_OPTIONS}

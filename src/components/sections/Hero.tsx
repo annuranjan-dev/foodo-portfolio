@@ -12,18 +12,13 @@ const TABS: { id: ProductTab; label: string }[] = [
 
 export function Hero({ activeTab, onTabChange }: Props) {
   return (
-    <section className="relative mx-auto max-w-7xl px-6 pb-8 pt-4">
-      <div
-        aria-hidden="true"
-        className="absolute left-6 top-0 hidden h-20 w-20 rounded-full bg-surface-2 ring-4 ring-paper sm:block"
-      />
-
+    <section className="relative mx-auto max-w-7xl px-6 pb-8 pt-20">
       <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
         <span className="rounded-pill bg-surface-2 px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-muted">
           Our work
         </span>
         <h1 className="mt-6 text-5xl font-semibold tracking-tight text-ink sm:text-6xl">
-          Food portfolio
+          Foodo Portfolio
         </h1>
 
         <div role="tablist" aria-label="Portfolio category" className="mt-8 flex items-center gap-6">

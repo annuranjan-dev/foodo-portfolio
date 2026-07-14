@@ -11,6 +11,8 @@
     "format:check": "prettier --check .",
     "data:build": "tsx scripts/parse-csv.ts",
     "data:scrape-videos": "tsx scripts/scrape-videos.ts",
+    "data:scrape-logos": "tsx scripts/scrape-logos.ts",
+    "data:screenshots": "tsx scripts/screenshot-homes.ts",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -27,6 +29,7 @@
     "@vitejs/plugin-react": "^6.0.3",
     "oxlint": "^1.71.0",
     "papaparse": "^5.5.4",
+    "playwright": "^1.61.1",
     "prettier": "^3.9.5",
     "tailwindcss": "^4.3.2",
     "tsx": "^4.23.1",

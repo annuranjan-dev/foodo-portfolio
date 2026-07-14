@@ -62,6 +62,11 @@ export function RestaurantCard({ restaurant }: Props) {
           />
         )}
 
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-black/70 via-black/30 to-transparent"
+        />
+
         {restaurant.type && (
           <span className="absolute left-3 top-3 rounded-pill bg-badge px-2.5 py-1 text-xs font-medium text-badge-ink">
             {restaurant.type}
@@ -69,7 +74,7 @@ export function RestaurantCard({ restaurant }: Props) {
         )}
 
         {openHref && (
-          <span className="absolute bottom-3 left-3 flex items-center gap-1 rounded-pill bg-paper/95 px-2.5 py-1 text-xs font-medium text-ink shadow-sm opacity-0 transition-opacity group-hover:opacity-100">
+          <span className="absolute right-3 top-3 flex items-center gap-1 rounded-pill bg-paper/95 px-2.5 py-1 text-xs font-medium text-ink shadow-sm opacity-0 transition-opacity group-hover:opacity-100">
             Open
             <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
               <path
@@ -81,6 +86,15 @@ export function RestaurantCard({ restaurant }: Props) {
               />
             </svg>
           </span>
+        )}
+
+        {restaurant.logo && (
+          <img
+            src={restaurant.logo}
+            alt=""
+            className="absolute bottom-3 left-3 h-10 max-w-[60%] object-contain drop-shadow-[0_2px_4px_rgb(0_0_0/0.35)]"
+            loading="lazy"
+          />
         )}
       </div>
 

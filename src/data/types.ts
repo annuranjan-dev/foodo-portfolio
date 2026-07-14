@@ -12,6 +12,8 @@ export type Restaurant = {
   type?: string
   cuisine?: string
   media?: Media
+  /** Restaurant logo — overlaid on the card. */
+  logo?: string
 }
 
 export type ProductTab = 'websites' | 'menus'

@@ -12,8 +12,9 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/bruncho",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/bruncho/hero-720p-h265.mp4",
-      "poster": "https://d8q1b3smcycac.cloudfront.net/bruncho/bruncho-thumbnail.png"
-    }
+      "poster": "/screenshots/bruncho.jpg"
+    },
+    "logo": "https://bruncho.co.uk/_next/image?url=%2Fimages%2Fhome%2Flogo.png&w=256&q=75"
   },
   {
     "id": "nur-manchester",
@@ -22,8 +23,9 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/nurcafe",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/nurcafe/nur-hero-720p.mp4",
-      "poster": "https://d8q1b3smcycac.cloudfront.net/nurcafe/nurcafe-thumbnail.png"
-    }
+      "poster": "/screenshots/nur-manchester.jpg"
+    },
+    "logo": "https://nurcafe.co.uk/Nur.svg"
   },
   {
     "id": "hitchki",
@@ -32,8 +34,9 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/hitchkicheadle",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/hitchki/hitchki-hero-720p.mp4",
-      "poster": "https://d8q1b3smcycac.cloudfront.net/hitchki/hitchki-thumbnail.png"
-    }
+      "poster": "/screenshots/hitchki.jpg"
+    },
+    "logo": "https://hitchki.co.uk/_next/image?url=%2Fimages%2Flogo.png&w=640&q=75"
   },
   {
     "id": "levant",
@@ -42,8 +45,9 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/levantdidsbury",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/levant/levant-hero-720p.mp4",
-      "poster": "https://levant-restaurant.uk/images/levant.png"
-    }
+      "poster": "/screenshots/levant.jpg"
+    },
+    "logo": "https://levant-restaurant.uk/_next/image?url=%2Fimages%2Fhome%2Fhero%2Flogo.png&w=640&q=75&dpl=dpl_33SiLBcj15xm1VJ78oD5nKrsszKJ"
   },
   {
     "id": "space-cafe",
@@ -53,7 +57,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/space/space-cafe-web.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/space/space-thumbnail.png"
-    }
+    },
+    "logo": "https://spacebarandgrill.co.uk/images/home/hero/dot.svg"
   },
   {
     "id": "zalos-lymm",
@@ -62,13 +67,19 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/lymmzaloscafe",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/zalos/zalos-cafe-hero-web-720p.mp4",
-      "poster": "https://zaloslymm.co.uk/images/zalo.png"
-    }
+      "poster": "/screenshots/zalos-lymm.jpg"
+    },
+    "logo": "https://zaloslymm.co.uk/_next/image?url=%2Fimages%2Fhome%2Fhero%2Flogo.png&w=640&q=75&dpl=dpl_9ACkauq6BYNYJWfSSkbaf97Vd571"
   },
   {
     "id": "sdk",
     "name": "SDK",
-    "websiteUrl": "https://sdk-bar.restaurant/"
+    "websiteUrl": "https://sdk-bar.restaurant/",
+    "media": {
+      "video": "",
+      "poster": "/screenshots/sdk.jpg"
+    },
+    "logo": "https://sdk-bar.restaurant/_next/image?url=%2Fimages%2Fhome%2Fhero%2Flogo.png&w=256&q=75&dpl=dpl_5UCawYLtRrPLrqXYiLVwYgei4kY1"
   },
   {
     "id": "marmaris",
@@ -76,8 +87,10 @@ export const restaurants: Restaurant[] = [
     "websiteUrl": "https://marmaristurkishkitchen.co.uk/",
     "arMenuUrl": "https://menu.thefoodo.com/r/marmariswarstone",
     "media": {
-      "video": "https://d39jh5z5qxktyi.cloudfront.net/marmaris/marmaris-hero-720p.mp4"
-    }
+      "video": "https://d39jh5z5qxktyi.cloudfront.net/marmaris/marmaris-hero-720p.mp4",
+      "poster": "/screenshots/marmaris.jpg"
+    },
+    "logo": "https://marmaristurkishkitchen.co.uk/_next/image?url=%2Fimages%2Flogo.png&w=384&q=75&dpl=dpl_5jcx5z3xjbucpcCaf7QL3zPvULqQ"
   },
   {
     "id": "bella-cucina",
@@ -86,8 +99,9 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/restaurant/684a814be950306c4dded42c",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/bellacusina/bella-cusina-hero-web-720p.mp4",
-      "poster": "https://d8q1b3smcycac.cloudfront.net/bellacusina/bella-cusina.png"
-    }
+      "poster": "/screenshots/bella-cucina.jpg"
+    },
+    "logo": "https://bellacucinauk.com/_next/image?url=%2Fimages%2Fhome%2Flogo.png&w=384&q=75&dpl=dpl_BhrbViJpt6d2Vn224fdKspFggFJz"
   },
   {
     "id": "istanbul-grill-bolton",
@@ -97,7 +111,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/bradshaw/bradshow-hero-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/bradshaw/bradshaw-thumbnail.png"
-    }
+    },
+    "logo": "https://istanbulgrillbolton.co.uk/_next/image?url=%2Fimages%2Fhome%2Fhero%2Flogo.webp&w=640&q=75&dpl=dpl_2MxGEBDHJNv4YaVU393wQoczh3oc"
   },
   {
     "id": "manna-restaurant",
@@ -106,7 +121,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://mannafoods.uk/videos/Manna%20WOA%20mob.mov",
       "poster": "https://d8q1b3smcycac.cloudfront.net/manna/manna-thumbnail.png"
-    }
+    },
+    "logo": "https://mannafoods.uk/_next/image?url=%2Fimages%2Flogo.webp&w=640&q=75"
   },
   {
     "id": "moorish-bistro",
@@ -120,15 +136,18 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/tiffinbox",
     "media": {
       "video": "https://thetiffinboxgroup.com/videos/hero.mp4"
-    }
+    },
+    "logo": "https://thetiffinboxgroup.com/_next/image?url=%2Fimages%2Flogo.png&w=256&q=75"
   },
   {
     "id": "elaf",
     "name": "Elaf",
     "websiteUrl": "https://elafrestaurant.com/",
     "media": {
-      "video": "https://d39jh5z5qxktyi.cloudfront.net/elaf/elaf-hero-web-720p.mp4"
-    }
+      "video": "https://d39jh5z5qxktyi.cloudfront.net/elaf/elaf-hero-web-720p.mp4",
+      "poster": "/screenshots/elaf.jpg"
+    },
+    "logo": "https://elafrestaurant.com/_next/image?url=%2Fimages%2Flogo.png&w=640&q=75&dpl=dpl_AG3stkdxE8vgxtvj7bTA4HQ6kvsC"
   },
   {
     "id": "tugra-preston",
@@ -137,8 +156,9 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/tugrameathousepreston",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/tugra/tugra-hero-web-720p.mp4",
-      "poster": "https://d8q1b3smcycac.cloudfront.net/tugra/tugra-thumbnail1.png"
-    }
+      "poster": "/screenshots/tugra-preston.jpg"
+    },
+    "logo": "https://tugra.co.uk/_next/image?url=%2Fimages%2Fhome%2Fhero%2Flogo-tugra.png&w=640&q=75&dpl=dpl_8RMXfpdGCwJRLWQjE3sKdgAercwr"
   },
   {
     "id": "eton-place",
@@ -148,7 +168,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/etonpalace/etonpalace-hero-web-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/etonpalace-thumbnail.png"
-    }
+    },
+    "logo": "https://etonplacewoolton.co.uk/_next/image?url=%2Fimages%2Fhome%2Fhero%2Flogo.png&w=640&q=75&dpl=dpl_BuTJ54nYNQywFVZdFxsspzsQZKE3"
   },
   {
     "id": "mantu",
@@ -157,8 +178,9 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/restaurant/67cddec12f433abe8f2d21b4",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/mantu/mantu-hero-web-720p.mp4",
-      "poster": "https://manturestaurant.co.uk/images/home/hero/bg.webp"
-    }
+      "poster": "/screenshots/mantu.jpg"
+    },
+    "logo": "https://manturestaurant.co.uk/images/home/hero/dot.svg"
   },
   {
     "id": "bosphorous",
@@ -167,8 +189,9 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/bosphorus",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/bosphorus/bosphorous-hero-720p.mp4",
-      "poster": "https://d8q1b3smcycac.cloudfront.net/bosphorous/bosphorus-thumbnail.png"
-    }
+      "poster": "/screenshots/bosphorous.jpg"
+    },
+    "logo": "https://www.bosphoruscoventry.co.uk/images/home/hero/dot.svg"
   },
   {
     "id": "vu-lounge",
@@ -178,7 +201,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/vulounge/vulounge-hero-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/vulounge/vulounge-thumbnail.png"
-    }
+    },
+    "logo": "https://vulounge.co.uk/_next/image?url=%2Fimages%2Fhome%2Flogo.png&w=128&q=75"
   },
   {
     "id": "elpueblo",
@@ -188,7 +212,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/elpueblo/elpeublo-hero-web-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/elpeublo/el-peublo-thumbnail.png"
-    }
+    },
+    "logo": "https://elpuebloliverpool.co.uk/_next/image?url=%2Fimages%2Fhome%2Fhero%2Flogo.png&w=640&q=75&dpl=dpl_8GC1B1xxVH6owrTnbEeNzNND8Jnw"
   },
   {
     "id": "simit-palace",
@@ -198,7 +223,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://simitpalace.co.uk/videos/bg.mp4",
       "poster": "https://simitpalace.co.uk/images/simit.png"
-    }
+    },
+    "logo": "https://simitpalace.co.uk/_next/image?url=%2Fimages%2Fhome%2Fhero%2Flogo.png&w=640&q=75&dpl=dpl_FTSPkyhYFav3XEY1NzVTfWPJjhmw"
   },
   {
     "id": "chadderton-grill",
@@ -207,8 +233,9 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/restaurant/681a5e12a629c07c97cbec1e",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/chadderation/chadderation-hero-web-720p.mp4",
-      "poster": "https://d8q1b3smcycac.cloudfront.net/chadderation/chadderation-thumbnail.png"
-    }
+      "poster": "/screenshots/chadderton-grill.jpg"
+    },
+    "logo": "https://chaddertonbarandgrill.co.uk/_next/image?url=%2Fimages%2Flogo.png&w=384&q=75&dpl=dpl_2F47scY4rXsZG6Q5aKZRS1z5dFdt"
   },
   {
     "id": "ora-lounge",
@@ -217,8 +244,9 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/oralounge",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/oralounge/ora-lounge-hero-web-720p.mp4",
-      "poster": "https://d8q1b3smcycac.cloudfront.net/oralounge/oralounge-thumbnail.png"
-    }
+      "poster": "/screenshots/ora-lounge.jpg"
+    },
+    "logo": "https://oralounge.co.uk/_next/image?url=%2Fimages%2Fhome%2Flogo.png&w=384&q=75&dpl=dpl_CmcJtSPRK7qzLwMsxPPPyWs1VX7r"
   },
   {
     "id": "king-of-siam",
@@ -226,8 +254,9 @@ export const restaurants: Restaurant[] = [
     "websiteUrl": "https://kingofsiam.co.uk/",
     "media": {
       "video": "https://d8q1b3smcycac.cloudfront.net/kingofsiam/king-of-siam-web.mp4",
-      "poster": "https://d8q1b3smcycac.cloudfront.net/kingofsiam/king-of-siam-thumbnail.png"
-    }
+      "poster": "/screenshots/king-of-siam.jpg"
+    },
+    "logo": "https://kingofsiam.co.uk/_next/image?url=%2Fimages%2Flogo.png&w=256&q=75&dpl=dpl_DDQ5pkcwvkjEXRrGH9GHckr6GAgU"
   },
   {
     "id": "ephesus",
@@ -237,7 +266,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/epheseus/epheseus-hero-web-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/epheseus/epheseus-thumbnail.png"
-    }
+    },
+    "logo": "https://ephesuscuisine.co.uk/_next/image?url=%2Fimages%2Fhome%2Fhero%2Flogo.png&w=640&q=75&dpl=dpl_H8pyMupFffCRHrwSQByfSGVxmRTo"
   },
   {
     "id": "la-vita",
@@ -245,8 +275,10 @@ export const restaurants: Restaurant[] = [
     "websiteUrl": "https://lavitabistro.co.uk/",
     "arMenuUrl": "https://menu.thefoodo.com/r/laVitabistrocafe",
     "media": {
-      "video": "https://lavitabistro.co.uk/video/bg.mp4"
-    }
+      "video": "https://lavitabistro.co.uk/video/bg.mp4",
+      "poster": "/screenshots/la-vita.jpg"
+    },
+    "logo": "https://lavitabistro.co.uk/_next/image?url=%2Fimages%2Fhome%2Fhero%2Flogo.png&w=640&q=75"
   },
   {
     "id": "antepzade-london",
@@ -255,7 +287,8 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/antepzadepatisserie",
     "media": {
       "video": "https://antepzadepatisserie.co.uk/videos/video.mp4"
-    }
+    },
+    "logo": "https://antepzadepatisserie.co.uk/images/home/footer/logo.svg"
   },
   {
     "id": "moonlight",
@@ -264,8 +297,9 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/restaurant_menu/688060343f199690182c6e2b",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/moonlight/moonlight-hero-web-720p.mp4",
-      "poster": "https://d8q1b3smcycac.cloudfront.net/moonlight/moonlight_thumbnail.png"
-    }
+      "poster": "/screenshots/moonlight.jpg"
+    },
+    "logo": "https://moonlightdesserts.co.uk/_next/image?url=%2Fimages%2Flogo.webp&w=384&q=75"
   },
   {
     "id": "marhaba-rusholme",
@@ -274,8 +308,9 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/marhabagelatorusholme",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/marhaba/marhaba-web-720p.mp4",
-      "poster": "https://d8q1b3smcycac.cloudfront.net/marhabawilslow/marhaba-thumbnail.png"
-    }
+      "poster": "/screenshots/marhaba-rusholme.jpg"
+    },
+    "logo": "https://marhabadesserts.co.uk/_next/image?url=%2Fimages%2Flogo.png&w=384&q=75&dpl=dpl_3hufPQ71wWBJqGcw3NLCwTxKCQ9s"
   },
   {
     "id": "solasta",
@@ -285,7 +320,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/solasta/solasta-hero-web-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/solasta-thumbnail.png"
-    }
+    },
+    "logo": "https://www.solastasteakhouse.com/_next/image?url=%2Fimages%2Fhome%2Fhero%2Fdot.png&w=640&q=75&dpl=dpl_7wdWsSsUczw8aEzSKfZi8dhcCh5z"
   },
   {
     "id": "blends",
@@ -295,7 +331,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d8q1b3smcycac.cloudfront.net/blends/blends-cafe-web.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/blends/Blends-cafe-thumbnail.png"
-    }
+    },
+    "logo": "https://blendsbrunch.co.uk/_next/image?url=%2Fimages%2Fhome%2Fhero%2Flogo.png&w=640&q=75"
   },
   {
     "id": "layla",
@@ -305,7 +342,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/layla/layla-hero-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/layla/layla-thumbnail.png"
-    }
+    },
+    "logo": "https://laylarestaurant.co.uk/_next/image?url=%2Fimages%2Fhome%2Fhero%2Flogo.png&w=640&q=75&dpl=dpl_Dkf8P5eMr4czuF1pie6bVh3owtqS"
   },
   {
     "id": "cafe-italia",
@@ -314,7 +352,8 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/cafeItalia",
     "media": {
       "video": "https://cafe-italia.co.uk/video/home/hero.mp4"
-    }
+    },
+    "logo": "https://cafe-italia.co.uk/_next/image?url=%2Fimages%2Flogo.png&w=384&q=75"
   },
   {
     "id": "bangkok7",
@@ -324,7 +363,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://bangkok7.co.uk/videos/hero.mp4",
       "poster": "https://bangkok7.co.uk/images/bangkok-poster.jpg"
-    }
+    },
+    "logo": "https://bangkok7.co.uk/_next/image?url=%2Fimages%2Flogo.png&w=384&q=75"
   },
   {
     "id": "bangkok9",
@@ -333,7 +373,8 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/thaibangkok",
     "media": {
       "video": "https://bangkok9.co.uk/videos/hero.mp4"
-    }
+    },
+    "logo": "https://bangkok9.co.uk/_next/image?url=%2Fimages%2Flogo.png&w=384&q=75&dpl=dpl_2cqgfWpMQ6wU9XqKPnYyQ2jcuWcR"
   },
   {
     "id": "ada-london",
@@ -342,7 +383,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/ada/ada-hero-mob-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/ada/ada_thumbnail.png"
-    }
+    },
+    "logo": "https://adarestaurantsenfield.co.uk/_next/image?url=%2Fimages%2Flogo.webp&w=2048&q=75"
   },
   {
     "id": "cafe-begum",
@@ -352,7 +394,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/cafebegum/cafebegum-hero-web-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/cafebegum/begum-thumbnail.png"
-    }
+    },
+    "logo": "https://cafebegum.com/images/logo1.svg"
   },
   {
     "id": "abaseen-preston",
@@ -361,7 +404,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/abaseen_preston/abaseen-hero-web-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/abaseen_preston/abaseen_pre_web_thumbnail.png"
-    }
+    },
+    "logo": "https://abaseen.uk/_next/image?url=%2Fimages%2Flogo.webp&w=640&q=75"
   },
   {
     "id": "lahori-london",
@@ -371,7 +415,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/lahori/lahori-hero-mob-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/lahori/lahori_thumbnail.png"
-    }
+    },
+    "logo": "https://www.lahorilondon.co.uk/_next/image?url=%2Fimages%2Flogo.webp&w=640&q=75"
   },
   {
     "id": "gunes-gencos",
@@ -380,7 +425,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/gunes/gunes-hero-web-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/gunes/gunes_web_thumbnail.png"
-    }
+    },
+    "logo": "https://gunes-one.vercel.app/_next/image?url=%2Fimages%2Flogo.webp&w=384&q=75"
   },
   {
     "id": "woody-grill-kilburn",
@@ -390,7 +436,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/woodygrill/woodygrillkillburn/woodygrill-killburn-hero-web-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/woodygrillkillburn/woodygrillkilburn_thumbnail.png"
-    }
+    },
+    "logo": "https://kilburn.woodygrill.co.uk/_next/image?url=%2Fimages%2Flogo1.webp&w=384&q=75&dpl=dpl_5MVoQT35WtYkEPZRGHgxCaMAenEv"
   },
   {
     "id": "woody-grill-dyne-road",
@@ -400,7 +447,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/woodygrill/dyanroad/woodygrill-dyneroad-hero-web-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/woodygrillnorthharrow/woodygrill_northharrow_thumbnail.png"
-    }
+    },
+    "logo": "https://dyne.woodygrill.co.uk/_next/image?url=%2Fimages%2Flogo.webp&w=384&q=75&dpl=dpl_766VnFzUtusNCHsF7qJc5LH8tsKP"
   },
   {
     "id": "woody-grill-neasden",
@@ -409,8 +457,9 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/woodygrillneasden",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/woodygrill/neasdon/woodygrill-wembly-hero-web-720p.mp4",
-      "poster": "https://d8q1b3smcycac.cloudfront.net/woodygrillwembly/woodygrill_wembly_thumbnail.png"
-    }
+      "poster": "/screenshots/woody-grill-neasden.jpg"
+    },
+    "logo": "https://neasden.woodygrill.co.uk/_next/image?url=%2Fimages%2Flogo.png&w=640&q=75&dpl=dpl_ApBKhQnjrFgNSGnVZPTu83gWnNfL"
   },
   {
     "id": "woody-grill-wealdstone",
@@ -419,7 +468,8 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/woodygrillwealdstone",
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/woodygrill/wealdstone/woodygrill-wealdstone-hero-web-720p.mp4"
-    }
+    },
+    "logo": "https://wealdstone.woodygrill.co.uk/_next/image?url=%2Fimages%2Flogo.webp&w=96&q=75&dpl=dpl_7r5AGwVVGEZwLiJBQXfqgRWFACtE"
   },
   {
     "id": "woody-grill-north-harrow",
@@ -429,7 +479,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/woodygrill/northharrow/woodygrill-north-arrow-hero-web-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/woodygrillnorthharrow/woodygrill_northharrow_thumbnail.png"
-    }
+    },
+    "logo": "https://northharrow.woodygrill.co.uk/_next/image?url=%2Fimages%2Flogo.png&w=640&q=75&dpl=dpl_3GW3cevNS4eeNwCudKH8zBYFHaFW"
   },
   {
     "id": "woody-grill-borehamwood",
@@ -439,7 +490,8 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/woodygrill/borehamwood/woodygrill-borehamwood-hero-web-720p.mp4",
       "poster": "https://d8q1b3smcycac.cloudfront.net/woodygrillborehamwood/woodygrillborehamwood_thumbnail.png"
-    }
+    },
+    "logo": "https://borehamwood.woodygrill.co.uk/_next/image?url=%2Fimages%2Flogo.webp&w=640&q=75&dpl=dpl_6pnygZsSM1TvohFGH7APCZMiWHWP"
   },
   {
     "id": "asma-steak-and-grill",
@@ -448,16 +500,26 @@ export const restaurants: Restaurant[] = [
     "media": {
       "video": "https://d39jh5z5qxktyi.cloudfront.net/asma/asma-hero-720p.mp4",
       "poster": "https://asmarestaurant.co.uk/images/home/hero/bg.webp"
-    }
+    },
+    "logo": "https://asmarestaurant.co.uk/_next/image?url=%2Fimages%2Flogo.webp&w=384&q=75"
   },
   {
     "id": "the-cod-father",
     "name": "The Cod Father",
-    "websiteUrl": "https://thecodfatherwoodstreet.co.uk/"
+    "websiteUrl": "https://thecodfatherwoodstreet.co.uk/",
+    "media": {
+      "video": "",
+      "poster": "/screenshots/the-cod-father.jpg"
+    }
   },
   {
     "id": "pizza-pino",
     "name": "Pizza Pino",
-    "websiteUrl": "https://pizzapinos.uk/"
+    "websiteUrl": "https://pizzapinos.uk/",
+    "media": {
+      "video": "",
+      "poster": "/screenshots/pizza-pino.jpg"
+    },
+    "logo": "https://pizzapinos.uk/_next/image?url=%2Fimages%2Flogo.webp&w=640&q=75"
   }
 ]
