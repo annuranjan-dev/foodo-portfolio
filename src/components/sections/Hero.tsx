@@ -1,3 +1,4 @@
+import { motion } from 'motion/react'
 import type { ProductTab } from '@/data/types'
 
 type Props = {
@@ -10,18 +11,37 @@ const TABS: { id: ProductTab; label: string }[] = [
   { id: 'menus', label: 'All Menu' },
 ]
 
+const EASE = [0.16, 1, 0.3, 1] as const
+
 export function Hero({ activeTab, onTabChange }: Props) {
   return (
     <section className="relative mx-auto max-w-7xl px-6 pb-8 pt-20">
       <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
-        <span className="rounded-pill bg-surface-2 px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-muted">
+        <motion.span
+          initial={{ opacity: 0, y: 8 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.4, ease: EASE }}
+          className="rounded-pill bg-surface-2 px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-muted"
+        >
           Our work
-        </span>
-        <h1 className="mt-6 text-5xl font-semibold tracking-tight text-ink sm:text-6xl">
+        </motion.span>
+        <motion.h1
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.08, ease: EASE }}
+          className="mt-6 text-5xl font-semibold tracking-tight text-ink sm:text-6xl"
+        >
           Foodo Portfolio
-        </h1>
+        </motion.h1>
 
-        <div role="tablist" aria-label="Portfolio category" className="mt-8 flex items-center gap-6">
+        <motion.div
+          role="tablist"
+          aria-label="Portfolio category"
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.2, ease: EASE }}
+          className="mt-8 flex items-center gap-6"
+        >
           {TABS.map((tab) => {
             const active = activeTab === tab.id
             return (
@@ -31,18 +51,22 @@ export function Hero({ activeTab, onTabChange }: Props) {
                 aria-selected={active}
                 onClick={() => onTabChange(tab.id)}
                 className={[
-                  'relative pb-2 text-sm transition',
+                  'relative pb-2 text-sm transition-colors',
                   active ? 'text-ink' : 'text-muted hover:text-ink',
                 ].join(' ')}
               >
                 {tab.label}
                 {active && (
-                  <span className="absolute bottom-0 left-0 h-0.5 w-full rounded-full bg-ink" />
+                  <motion.span
+                    layoutId="tab-underline"
+                    transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                    className="absolute bottom-0 left-0 h-0.5 w-full rounded-full bg-ink"
+                  />
                 )}
               </button>
             )
           })}
-        </div>
+        </motion.div>
       </div>
     </section>
   )
