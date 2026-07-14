@@ -1,7 +1,9 @@
+import { MotionConfig } from 'motion/react'
 import { useMemo, useState } from 'react'
 import { Filters } from '@/components/sections/Filters'
 import { Hero } from '@/components/sections/Hero'
 import { RestaurantGrid } from '@/components/sections/RestaurantGrid'
+import { BackgroundGradient } from '@/components/ui/BackgroundGradient'
 import { CUISINE_OPTIONS, TYPE_OPTIONS } from '@/data/filters'
 import { restaurants } from '@/data/restaurants'
 import type { ProductTab } from '@/data/types'
@@ -25,20 +27,25 @@ function App() {
   }, [tab, type, cuisine, search])
 
   return (
-    <div className="min-h-screen bg-paper text-ink">
-      <Hero activeTab={tab} onTabChange={setTab} />
-      <Filters
-        types={TYPE_OPTIONS}
-        cuisines={CUISINE_OPTIONS}
-        selectedType={type}
-        selectedCuisine={cuisine}
-        onTypeChange={setType}
-        onCuisineChange={setCuisine}
-        search={search}
-        onSearchChange={setSearch}
-      />
-      <RestaurantGrid restaurants={filtered} />
-    </div>
+    <MotionConfig reducedMotion="user">
+      <div className="relative min-h-screen bg-paper text-ink">
+        <BackgroundGradient />
+        <div className="relative">
+          <Hero activeTab={tab} onTabChange={setTab} />
+          <Filters
+            types={TYPE_OPTIONS}
+            cuisines={CUISINE_OPTIONS}
+            selectedType={type}
+            selectedCuisine={cuisine}
+            onTypeChange={setType}
+            onCuisineChange={setCuisine}
+            search={search}
+            onSearchChange={setSearch}
+          />
+          <RestaurantGrid restaurants={filtered} />
+        </div>
+      </div>
+    </MotionConfig>
   )
 }
 
