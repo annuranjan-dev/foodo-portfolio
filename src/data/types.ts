@@ -8,9 +8,13 @@ export type Restaurant = {
   name: string
   websiteUrl?: string
   arMenuUrl?: string
-  /** City/place — displayed on card badge + drives "Browse by type" filter. */
+  /** Category (Restaurant, Cafe, Bar…) — card badge + "Browse by type" filter. */
   type?: string
   cuisine?: string
+  /** City / place from the CSV `Location` column. */
+  location?: string
+  /** CSV `Stage` — "Existing Client" or "Pipeline". */
+  stage?: string
   /** Home page media (hero video + poster screenshot). */
   media?: Media
   /** Restaurant logo — overlaid on the card. */

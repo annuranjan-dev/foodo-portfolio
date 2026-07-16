@@ -1,25 +1,32 @@
-// Placeholder filter options — pending client-provided city + cuisine data.
-// Values shown in the Figma layout. Filter logic in App.tsx passes rows
-// through if their `type`/`cuisine` fields are still undefined, so these
-// selections have no effect until per-restaurant fields are populated.
+// Filter options sourced from `Foodo_Client_Directory - Summary.csv`.
+// Ordered by count (descending). Values with zero count omitted.
+// Regenerate manually when the Summary sheet changes.
 
 export const TYPE_OPTIONS = [
-  'Liverpool',
-  'London',
-  'Manchester',
-  'Chester',
-  'Warrington',
-  'Chorley',
-  'Leeds',
+  'Restaurant',
+  'Cafe',
+  'Grill/Steakhouse',
+  'Lounge',
+  'Dessert Parlour',
+  'Bakery/Patisserie',
+  'Bistro',
+  'Bar & Grill',
+  'Bar',
+  'Takeaway',
 ]
 
 export const CUISINE_OPTIONS = [
-  'Mediterranean',
+  'Multi-cuisine',
   'Turkish',
-  'British',
+  'Mediterranean',
   'Italian',
-  'Modern European',
-  'American',
-  'Spanish',
   'Indian',
+  'Coffee & Brunch',
+  'Middle Eastern',
+  'British',
+  'Pakistani',
+  'Thai',
+  'Desserts',
+  'Mexican',
+  'Afghan',
 ]
