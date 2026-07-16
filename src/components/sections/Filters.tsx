@@ -40,6 +40,9 @@ export function Filters({
         </FilterRow>
 
         <FilterRow label="Browse by cuisine:" className="mt-4">
+          <Pill active={selectedCuisine === null} onClick={() => onCuisineChange(null)}>
+            All
+          </Pill>
           {cuisines.map((c) => (
             <Pill
               key={c}
