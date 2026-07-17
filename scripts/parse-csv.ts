@@ -17,6 +17,7 @@ const OUT_PATH = path.resolve(__dirname, '../src/data/restaurants.ts')
 const VIDEO_URLS_PATH = path.resolve(__dirname, '../client_data/video_urls.json')
 const LOGO_URLS_PATH = path.resolve(__dirname, '../client_data/logo_urls.json')
 const SCREENSHOTS_DIR = path.resolve(__dirname, '../public/screenshots')
+const LOGOS_DIR = path.resolve(__dirname, '../public/logos')
 
 type NewCsvRow = {
   'No.'?: string
@@ -96,17 +97,25 @@ for (const row of data) {
 
   const scraped = videoMap[id]
   const video = scraped && !('error' in scraped) ? scraped.video : undefined
-  const screenshotPath = path.join(SCREENSHOTS_DIR, `${id}.jpg`)
-  const localPoster = existsSync(screenshotPath) ? `/screenshots/${id}.jpg` : undefined
+  const screenshotPath = path.join(SCREENSHOTS_DIR, `${id}.webp`)
+  const localPoster = existsSync(screenshotPath) ? `/screenshots/${id}.webp` : undefined
   const scrapedPoster = scraped && !('error' in scraped) ? scraped.poster : undefined
   const poster = localPoster ?? scrapedPoster
 
   const mediaField: Media | undefined =
     video || poster ? { video: video ?? '', ...(poster && { poster }) } : undefined
 
+  // Prefer a local logo (SVG > WebP) over the scraped URL.
+  const localSvg = path.join(LOGOS_DIR, `${id}.svg`)
+  const localWebp = path.join(LOGOS_DIR, `${id}.webp`)
   const logoEntry = logoMap[id]
-  const logo =
+  const scrapedLogo =
     logoEntry && !('error' in logoEntry) ? logoEntry.logo.replaceAll('&amp;', '&') : undefined
+  const logo = existsSync(localSvg)
+    ? `/logos/${id}.svg`
+    : existsSync(localWebp)
+      ? `/logos/${id}.webp`
+      : scrapedLogo
 
   const websiteUrl = firstUrl(row.Website)
   const arMenuUrl = arMap.get(id)

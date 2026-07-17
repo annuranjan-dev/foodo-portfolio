@@ -8,7 +8,7 @@ type Props = {
   variant?: ProductTab
 }
 
-const PLACEHOLDER_POSTER = '/placeholder-poster.svg'
+const PLACEHOLDER_POSTER = '/screenshots/default.webp'
 const BORDER_STROKE = 3
 const BORDER_RADIUS = 12
 const BORDER_DURATION = 1.15
