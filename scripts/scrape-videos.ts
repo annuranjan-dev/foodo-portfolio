@@ -47,9 +47,13 @@ async function scrapeOnce(url: string): Promise<Media> {
 
     if (!src) return { error: 'video tag has no src' }
 
+    const resolvedPoster = poster ? new URL(poster, url).href : undefined
+    const usePoster =
+      resolvedPoster && !/(^https?:\/\/(www\.)?figma\.com\/)/i.test(resolvedPoster)
+
     return {
       video: new URL(src, url).href,
-      ...(poster && { poster: new URL(poster, url).href }),
+      ...(usePoster && { poster: resolvedPoster }),
     }
   } catch (err) {
     return { error: err instanceof Error ? err.message : String(err) }
