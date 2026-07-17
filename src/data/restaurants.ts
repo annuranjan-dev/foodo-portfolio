@@ -588,7 +588,10 @@ export const restaurants: Restaurant[] = [
     "arMenuUrl": "https://menu.thefoodo.com/r/menu/aroma",
     "type": "Restaurant",
     "cuisine": "Multi-cuisine",
-    "stage": "Existing Client"
+    "stage": "Existing Client",
+    "media": {
+      "video": "https://aroma-nu.vercel.app/video/bg.mp4"
+    }
   },
   {
     "id": "abaseen-preston",
@@ -782,7 +785,11 @@ export const restaurants: Restaurant[] = [
     "websiteUrl": "https://mediterranean-kitchen.vercel.app/",
     "type": "Restaurant",
     "cuisine": "Mediterranean",
-    "stage": "Pipeline"
+    "stage": "Pipeline",
+    "media": {
+      "video": "https://mediterranean-kitchen.vercel.app/assets/home/hero.mp4",
+      "poster": "https://mediterranean-kitchen.vercel.app/assets/home/hero.webp"
+    }
   },
   {
     "id": "aynur",
@@ -790,7 +797,11 @@ export const restaurants: Restaurant[] = [
     "websiteUrl": "https://aynur-fawn.vercel.app/",
     "type": "Restaurant",
     "cuisine": "Turkish",
-    "stage": "Pipeline"
+    "stage": "Pipeline",
+    "media": {
+      "video": "https://aynur-fawn.vercel.app/assets/home/hero.mp4",
+      "poster": "https://aynur-fawn.vercel.app/assets/home/hero.webp"
+    }
   },
   {
     "id": "rokka-culcheth",
@@ -799,7 +810,11 @@ export const restaurants: Restaurant[] = [
     "type": "Restaurant",
     "cuisine": "Multi-cuisine",
     "location": "Culcheth",
-    "stage": "Pipeline"
+    "stage": "Pipeline",
+    "media": {
+      "video": "https://rokka-theta.vercel.app/images/hero.mp4",
+      "poster": "https://rokka-theta.vercel.app/images/hero-bg.png"
+    }
   },
   {
     "id": "marhaba-blackburn",
@@ -808,7 +823,11 @@ export const restaurants: Restaurant[] = [
     "type": "Dessert Parlour",
     "cuisine": "Desserts",
     "location": "Blackburn",
-    "stage": "Pipeline"
+    "stage": "Pipeline",
+    "media": {
+      "video": "https://marhaba2-pink.vercel.app/images/home/hero.mp4",
+      "poster": "https://marhaba2-pink.vercel.app/images/home/hero.png"
+    }
   },
   {
     "id": "cafe-vero",
@@ -816,7 +835,10 @@ export const restaurants: Restaurant[] = [
     "websiteUrl": "https://caffe-vero.vercel.app/",
     "type": "Cafe",
     "cuisine": "Italian",
-    "stage": "Pipeline"
+    "stage": "Pipeline",
+    "media": {
+      "video": "https://caffe-vero.vercel.app/assets/home/hero/hero-mobile.mp4"
+    }
   },
   {
     "id": "brewd-cafe",
@@ -824,7 +846,11 @@ export const restaurants: Restaurant[] = [
     "websiteUrl": "https://brewdcoffee.vercel.app/",
     "type": "Cafe",
     "cuisine": "Coffee & Brunch",
-    "stage": "Pipeline"
+    "stage": "Pipeline",
+    "media": {
+      "video": "https://brewdcoffee.vercel.app/assets/home/hero.mp4",
+      "poster": "https://brewdcoffee.vercel.app/assets/home/hero-bg.webp"
+    }
   },
   {
     "id": "olio-didsbury",
@@ -833,7 +859,10 @@ export const restaurants: Restaurant[] = [
     "type": "Bakery/Patisserie",
     "cuisine": "Italian",
     "location": "Didsbury",
-    "stage": "Pipeline"
+    "stage": "Pipeline",
+    "media": {
+      "video": "https://olio-bakery.vercel.app/assets/home/hero/hero.mp4"
+    }
   },
   {
     "id": "king-williams",
@@ -841,7 +870,11 @@ export const restaurants: Restaurant[] = [
     "websiteUrl": "https://king-william.vercel.app/",
     "type": "Restaurant",
     "cuisine": "British",
-    "stage": "Pipeline"
+    "stage": "Pipeline",
+    "media": {
+      "video": "https://king-william.vercel.app/hero.mp4",
+      "poster": "https://www.figma.com/api/mcp/asset/e6abe23c-dc10-4651-b6cd-a6be784f346b"
+    }
   },
   {
     "id": "jennys-cafe-and-bar",
@@ -849,7 +882,10 @@ export const restaurants: Restaurant[] = [
     "websiteUrl": "https://jennys-sigma.vercel.app/",
     "type": "Cafe",
     "cuisine": "Multi-cuisine",
-    "stage": "Pipeline"
+    "stage": "Pipeline",
+    "media": {
+      "video": "https://jennys-sigma.vercel.app/assets/home/hero/hero-mobile.mp4"
+    }
   },
   {
     "id": "mila-cafe",
@@ -873,7 +909,11 @@ export const restaurants: Restaurant[] = [
     "websiteUrl": "https://oldbankcafe.vercel.app/",
     "type": "Cafe",
     "cuisine": "British",
-    "stage": "Pipeline"
+    "stage": "Pipeline",
+    "media": {
+      "video": "https://oldbankcafe.vercel.app/assets/hero.mp4",
+      "poster": "https://oldbankcafe.vercel.app/assets/hero.webp"
+    }
   },
   {
     "id": "jasmine-pipeline",
