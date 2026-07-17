@@ -36,9 +36,14 @@ async function scrapeOnce(url: string): Promise<Result> {
     const headerRegion = headerEnd > 0 ? html.slice(0, headerEnd) : html.slice(0, 8000)
 
     const imgTagsInHeader = headerRegion.match(/<img\b[^>]+>/gi) ?? []
-    const logoImg = imgTagsInHeader.find((tag) => /logo/i.test(tag))
-    if (logoImg) {
-      const src = logoImg.match(/\bsrc="([^"]+)"/i)?.[1]
+    const logoTags = imgTagsInHeader.filter((tag) => /logo/i.test(tag))
+    // Prefer an SVG variant among logo-tagged <img>s, since SVG scales sharp on cards.
+    const svgLogo = logoTags.find((tag) =>
+      /\bsrc="[^"]*\.svg(\?|")/i.test(tag),
+    )
+    const chosen = svgLogo ?? logoTags[0]
+    if (chosen) {
+      const src = chosen.match(/\bsrc="([^"]+)"/i)?.[1]
       if (src) return { logo: new URL(src, url).href, source: 'img-tag' }
     }
 

@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="No image">
-  <rect width="400" height="300" fill="#f4f4f5" />
-  <g transform="translate(200 150)" fill="none" stroke="#a1a1aa" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="-24" y="-18" width="48" height="36" rx="4" />
-    <circle cx="-10" cy="-6" r="3.5" />
-    <path d="M-24 12 L-6 -2 L4 8 L14 -2 L24 10" />
-  </g>
-  <text x="200" y="205" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#71717a">No image</text>
-</svg>
