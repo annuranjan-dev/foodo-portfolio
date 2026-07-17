@@ -1,4 +1,5 @@
-import { useEffect, useRef } from 'react'
+import { motion } from 'motion/react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { ProductTab, Restaurant } from '@/data/types'
 import { useInView } from '@/hooks/useInView'
 
@@ -8,10 +9,26 @@ type Props = {
 }
 
 const PLACEHOLDER_POSTER = '/placeholder-poster.svg'
+const BORDER_STROKE = 3
+const BORDER_RADIUS = 12
+const BORDER_DURATION = 1.15
 
 export function RestaurantCard({ restaurant, variant = 'websites' }: Props) {
   const [ref, inView] = useInView<HTMLDivElement>({ rootMargin: '200px' })
   const videoRef = useRef<HTMLVideoElement | null>(null)
+  const [dims, setDims] = useState({ w: 0, h: 0 })
+  const [hoverKey, setHoverKey] = useState(0)
+
+  useLayoutEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const observer = new ResizeObserver((entries) => {
+      const rect = entries[0]?.contentRect
+      if (rect) setDims({ w: rect.width, h: rect.height })
+    })
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [ref])
 
   const media = restaurant.media
   const poster = media?.poster || PLACEHOLDER_POSTER
@@ -39,6 +56,7 @@ export function RestaurantCard({ restaurant, variant = 'websites' }: Props) {
   return (
     <Wrapper
       {...wrapperProps}
+      onMouseEnter={() => setHoverKey((k) => k + 1)}
       className="group flex flex-col gap-3 outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 rounded-xl"
     >
       <div
@@ -99,6 +117,45 @@ export function RestaurantCard({ restaurant, variant = 'websites' }: Props) {
             className="absolute bottom-3 left-3 h-10 max-w-[60%] object-contain drop-shadow-[0_2px_4px_rgb(0_0_0/0.35)]"
             loading="lazy"
           />
+        )}
+
+        {dims.w > 0 && dims.h > 0 && (
+          <svg
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 h-full w-full text-brand"
+            width={dims.w}
+            height={dims.h}
+            fill="none"
+          >
+            <motion.rect
+              key={hoverKey}
+              x={BORDER_STROKE / 2}
+              y={BORDER_STROKE / 2}
+              width={dims.w - BORDER_STROKE}
+              height={dims.h - BORDER_STROKE}
+              rx={BORDER_RADIUS - BORDER_STROKE / 2}
+              ry={BORDER_RADIUS - BORDER_STROKE / 2}
+              stroke="currentColor"
+              strokeWidth={BORDER_STROKE}
+              strokeLinecap="round"
+              pathLength={1}
+              strokeDasharray="0.28 0.72"
+              initial={{ strokeDashoffset: -0.2, opacity: 0 }}
+              animate={
+                hoverKey === 0
+                  ? { opacity: 0 }
+                  : { strokeDashoffset: -1.2, opacity: [0, 1, 1, 0] }
+              }
+              transition={{
+                duration: BORDER_DURATION,
+                ease: [0.65, 0, 0.35, 1],
+                opacity: {
+                  times: [0, 0.08, 0.85, 1],
+                  duration: BORDER_DURATION,
+                },
+              }}
+            />
+          </svg>
         )}
       </div>
 
