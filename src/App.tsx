@@ -1,5 +1,6 @@
 import { MotionConfig } from 'motion/react'
 import { useMemo, useState } from 'react'
+import { Contact } from '@/components/contact/Contact'
 import { Filters } from '@/components/sections/Filters'
 import { Hero } from '@/components/sections/Hero'
 import { RestaurantGrid } from '@/components/sections/RestaurantGrid'
@@ -44,6 +45,7 @@ function App() {
           />
           <RestaurantGrid restaurants={filtered} variant={tab} />
         </div>
+        <Contact />
       </div>
     </MotionConfig>
   )
